@@ -1,0 +1,28 @@
+{
+  "model": "autovla",
+  "precision": "int8",
+  "upstream_revision": "ba34eed74ce6729e7986592d0e66cbaca397b4fa",
+  "seed": 0,
+  "gpu": "NVIDIA A40",
+  "torch": "2.4.0+cu121",
+  "requested": 100,
+  "failed": 0,
+  "warmup_latency_s": [
+    123.48088703118265,
+    124.75969719700515,
+    122.8998017385602,
+    123.91678140871227,
+    124.41096804663539
+  ],
+  "weights": {
+    "vlm_bytes": 4078263120,
+    "planner_bytes": 0,
+    "int8_parameter_fraction": 0.9152782676256049,
+    "quantized_linear_layers": 414,
+    "a40_triton_executed_layers": 0
+  },
+  "latency_median_s": 124.29412027169019,
+  "latency_p95_s": 125.76026215953753,
+  "peak_allocated_bytes_mean": 11768242626.56,
+  "peak_reserved_bytes_max": 12448694272
+}

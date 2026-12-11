@@ -1,0 +1,28 @@
+{
+  "model": "recogdrive",
+  "precision": "fp16",
+  "upstream_revision": "5831ee83c7a6a40bf6919715b96b0e9ba2b48335",
+  "seed": 0,
+  "gpu": "NVIDIA A40",
+  "torch": "2.4.0",
+  "requested": 100,
+  "failed": 0,
+  "warmup_latency_s": [
+    0.5019804425537586,
+    0.4393834639340639,
+    0.4903946556150913,
+    0.4384325072169304,
+    0.43928878009319305
+  ],
+  "weights": {
+    "vlm_bytes": 4177964288,
+    "planner_bytes": 0,
+    "int8_parameter_fraction": 0.0,
+    "quantized_linear_layers": 0,
+    "a40_triton_executed_layers": 0
+  },
+  "latency_median_s": 0.4618075378239155,
+  "latency_p95_s": 0.5037913845852017,
+  "peak_allocated_bytes_mean": 5485126144.0,
+  "peak_reserved_bytes_max": 6046089216
+}

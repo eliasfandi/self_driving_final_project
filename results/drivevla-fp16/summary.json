@@ -1,0 +1,28 @@
+{
+  "model": "drivevla",
+  "precision": "fp16",
+  "upstream_revision": "a55766ce46ee55d9035b93816e57b8d933166482",
+  "seed": null,
+  "gpu": "NVIDIA A40",
+  "torch": "2.4.0+cu121",
+  "requested": 100,
+  "failed": 0,
+  "warmup_latency_s": [
+    6.792429519817233,
+    2.684029418975115,
+    2.68319901637733,
+    2.685828521847725,
+    2.692414404824376
+  ],
+  "weights": {
+    "vlm_bytes": 17049567232,
+    "planner_bytes": 1201973254,
+    "int8_parameter_fraction": 0.0,
+    "quantized_linear_layers": 0,
+    "a40_triton_executed_layers": 0
+  },
+  "latency_median_s": 2.7950087673962116,
+  "latency_p95_s": 2.822068314440548,
+  "peak_allocated_bytes_mean": 18541536512.0,
+  "peak_reserved_bytes_max": 18740150272
+}

@@ -1,0 +1,18 @@
+FROM ubuntu:22.04
+ENV DEBIAN_FRONTEND=noninteractive PIP_NO_CACHE_DIR=1 \
+    NAVSIM_DEVKIT_ROOT=/opt/navsim NAVSIM_EXP_ROOT=/results \
+    OPENSCENE_DATA_ROOT=/data NUPLAN_MAPS_ROOT=/data/maps \
+    NUPLAN_MAP_VERSION=nuplan-maps-v1.0 \
+    NAVSIM_V2_REVISION=0a380a9063d7162ec93d0f51e9990ebac585f720
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git ca-certificates build-essential python3 python3-pip python3-dev \
+    libgdal-dev gdal-bin libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+RUN python3 -m pip install torch==2.0.1 torchvision==0.15.2 \
+    --index-url https://download.pytorch.org/whl/cpu
+ARG NAVSIM_REV=0a380a9063d7162ec93d0f51e9990ebac585f720
+RUN git clone https://github.com/autonomousvision/navsim.git /opt/navsim \
+    && git -C /opt/navsim checkout "$NAVSIM_REV" \
+    && grep -vE '^(torch|torchvision)==' /opt/navsim/requirements.txt > /tmp/req.txt \
+    && python3 -m pip install -r /tmp/req.txt \
+    && python3 -m pip install --no-deps -e /opt/navsim
+WORKDIR /opt/navsim

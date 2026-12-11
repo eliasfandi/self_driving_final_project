@@ -1,0 +1,17 @@
+# downloaded or generated
+/models/
+/data/
+/analysis/figures/
+*.ckpt
+*.safetensors
+*.pt
+*.pkl
+*.sif
+*.log
+slurm-*.out
+
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.env

@@ -1,0 +1,15 @@
+{
+  "benchmark": "NAVSIM v2 navtest, one stage",
+  "scored": 100,
+  "failed": 0,
+  "epdms": 82.18244088494802,
+  "unfiltered_score": 76.03958374209088,
+  "no_at_fault_collisions": 0.94,
+  "drivable_area_compliance": 0.94,
+  "driving_direction_compliance": 0.99,
+  "traffic_light_compliance": 0.99,
+  "ego_progress": 0.8854112063321155,
+  "time_to_collision_within_bound": 0.97,
+  "lane_keeping": 0.94,
+  "history_comfort": 0.97
+}
